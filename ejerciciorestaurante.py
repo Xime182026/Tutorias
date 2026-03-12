@@ -7,7 +7,7 @@ Menu
 2.Pizza
 3.Salchipapas
 """
-print(menu)
+"""print(menu)
  
 opciones = int(input("Seleccione su opcion: "))
 hamburgueza = 20000
@@ -20,5 +20,35 @@ elif opciones == 2:
 elif opciones == 3:
     print("El costo e: " ,salchipapas)
 else:
-   print("Seleccione una opcion valida: ")
+   print("Seleccione una opcion valida: ")"""
 
+menu="""
+Restaurante brisa colonial
+1. hambuergueza
+2. pizza
+3. Ensalada
+4. Salchipapa
+5.Perro caliente
+6.salir
+"""
+
+print(menu)
+opcion = 0
+while opcion != 6:
+    opcion = int(input("ingrese una opcion : "))
+    if opcion == 1:
+        print("hamburgueza")
+    elif opcion == 2:
+          print("pizza")
+    elif opcion == 3:
+          print("Ensalada")
+    elif opcion == 4:
+          print("Salchipapa")
+    elif opcion == 5:
+          print("perro caliente")
+    elif opcion == 6:
+         print("Gracias por visitar el restaurante Brisa Colonial")
+         break
+    else:
+        print("Digite una opcion valida")
+    print(menu)
